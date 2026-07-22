@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sugestão de Presentes</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+
+<h1>🦖 Sugestão de Presentes</h1>
+
+<div id="carrinho">
+🎁 <span id="contador">0</span>
+</div>
+
+</header>
+
+<p class="texto">
+Escolha um ou mais presentes e confirme pelo WhatsApp.
+</p>
+
+<div class="produtos">
+
+<!-- Roupa -->
+
+<div class="card">
+
+<img src="img/roupa.jpg">
+
+<h2>👕 Roupa</h2>
+
+<p>Tamanho 2 a 3 anos</p>
+
+<label>
+<input type="checkbox" value="Roupa tamanho 2 a 3 anos">
+Selecionar
+</label>
+
+</div>
+
+<!-- Blocos -->
+
+<div class="card">
+
+<img src="img/blocos.jpg">
+
+<h2>Blocos de montar</h2>
+
+<label>
+<input type="checkbox" value="Blocos de montar">
+Selecionar
+</label>
+
+</div>
+
+<!-- Livro -->
+
+<div class="card">
+
+<img src="img/abaco.jpeg">
+
+<h2>Abaco</h2>
+
+<label>
+<input type="checkbox" value="Livro sensorial">
+Selecionar
+</label>
+
+</div>
+
+<!-- Quebra -->
+
+<div class="card">
+
+<img src="img/quebra.jpg">
+
+<h2>Quebra-cabeça</h2>
+
+<label>
+<input type="checkbox" value="Quebra-cabeça">
+Selecionar
+</label>
+
+</div>
+
+<!-- Cubos -->
+
+<div class="card">
+
+<img src="img/cubos.jpg">
+
+<h2>Cubos educativos</h2>
+
+<label>
+<input type="checkbox" value="Cubos educativos">
+Selecionar
+</label>
+
+</div>
+
+<!-- Encaixe -->
+
+<div class="card">
+
+<img src="img/encaixe.jpg">
+
+<h2>Jogo de encaixe</h2>
+
+<label>
+<input type="checkbox" value="Jogo de encaixe">
+Selecionar
+</label>
+
+</div>
+
+<!-- Outros -->
+
+<div class="card">
+
+<img src="img/outros.jpg">
+
+<h2>Outros...</h2>
+
+<label>
+<input type="checkbox" value="Cubos educativos">
+Selecionar
+</label>
+
+</div>
+
+
+
+</div>
+
+<div class="selecionados">
+
+<h2>Presentes escolhidos</h2>
+
+<ul id="lista"></ul>
+
+<button onclick="enviarWhatsapp()">
+Confirmar pelo WhatsApp
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
